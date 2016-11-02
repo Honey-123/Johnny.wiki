@@ -15,11 +15,11 @@
 没说出口的话要记得说<br/>
 无论如何<br/>
 都希望我喜欢的你们能平平安安的过完这一生<br/></div>
-     
-<br><img src="http://img.hb.aicdn.com/04774fded01448460b2647156bc213fd7de211e940a1-jz5bTp_fw658"height="400"width="600">
+  </div><div align="center">   
+<br><img src="http://img.hb.aicdn.com/04774fded01448460b2647156bc213fd7de211e940a1-jz5bTp_fw658"height="400"width="600"></div>
 
 
-</div><div align="center">
+
 
   <p style="color:#DC143C;font-size:30px;font-family: "微软雅黑"";
  <br> 人生就像心电图</br>
