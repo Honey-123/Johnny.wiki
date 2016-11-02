@@ -1,10 +1,10 @@
-
+## 
 <html>
 <body>
 <div align="center">
 <h1><marquee behavior=alternate>
 人生就像心电图 必须折腾起来
-<br><img src="http://img.hb.aicdn.com/39dd09f421cdbd7fb5fae01ce5953cf513676940ca77-T3vq3X_fw658"height="400"width="500"></marquee></h1><br>
+<br><img src="http://img.hb.aicdn.com/39dd09f421cdbd7fb5fae01ce5953cf513676940ca77-T3vq3X_fw658"height="400"width="600"></marquee></h1><br>
 
 </marquee></h1><br>
 </div><div align="center">
